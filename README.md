@@ -10,4 +10,4 @@
 <p align="center"> ____________________________________________________________ </p>
 
 <p align="center"> <a href="https://inkyinkington.straw.page/">strawpage</a> + <a href="https://rentry.co/inkytheinkazoid">rentry</a> + <a href="https://inkyinkington.atabook.org/">atabook</a> + <a href="https://pronouns.cc/@1nkyluv">pronouns page</a> </p>
-art by linquinttt on tiktok! ^_^
+
