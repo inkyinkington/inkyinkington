@@ -8,5 +8,5 @@
 <p align="center"> read for info ↴ </p>
 <p align="center"> ____________________________________________________________ </p>
 
-<p align="center"> <a href="https://inkyshotel.straw.page">strawpage</a> + <a href="https://rentry.co/inkytheinkazoid">rentry</a> + <a href="https://inkyinkington.atabook.org/">atabook</a> + <a href="https://pronouns.cc/@1nkyluv">pronouns page</a> </p>
+<p align="center"> <a href="https://inkyshotel.straw.page">strawpage</a> + href="https://inkyinkington.atabook.org/">atabook</a> + <a href="https://pronouns.cc/@1nkyluv">pronouns page</a> </p>
 
